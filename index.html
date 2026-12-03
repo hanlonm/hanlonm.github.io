@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matthew Hanlon</title>
+  <meta name="description" content="Matthew Hanlon, software and machine learning engineer in Zürich. Computer vision, MLOps and robotics.">
+  <meta property="og:title" content="Matthew Hanlon">
+  <meta property="og:description" content="Software and machine learning engineer in Zürich. Computer vision, MLOps and robotics.">
+  <meta property="og:image" content="https://hanlonm.github.io/assets/portrait.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header class="intro">
+      <img class="portrait" src="assets/portrait.jpg" alt="Portrait of Matthew Hanlon" width="132" height="164">
+      <div>
+        <h1>Matthew Hanlon</h1>
+        <p class="role">Software &amp; Machine Learning Engineer</p>
+        <p class="where">Zürich, Switzerland</p>
+        <nav class="links" aria-label="Contact">
+          <a href="https://www.linkedin.com/in/matthew-hanlon-275a63151/">LinkedIn</a>
+          <a href="https://github.com/hanlonm">GitHub</a>
+          <a href="cv.pdf">CV (PDF)</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="about">
+      <p>
+        I work on computer vision for autonomous passenger transport at
+        <a href="https://www.mantisropewaytechnologies.com/">Mantis Ropeway Technologies</a>:
+        training detection models and building the data, training and deployment pipelines
+        around them. Before that I studied mechanical engineering and robotics at ETH Zürich.
+      </p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <ul class="timeline">
+        <li><span class="when">2025 – now</span><span><b>Software and ML Engineer</b>, Mantis Ropeway Technologies</span></li>
+        <li><span class="when">2024</span><span><b>Computer Vision and ML Intern</b>, Scandit</span></li>
+        <li><span class="when">2022 – 2023</span><span><b>Working Student, Mapping</b>, Verity</span></li>
+        <li><span class="when">2020 – 2022</span><span><b>Robotics Software Developer</b>, F&amp;P Personal Robotics</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Publication</h2>
+      <article class="paper">
+        <figure class="toy">
+          <canvas id="map" aria-label="A small interactive map: a robot turns its camera towards the landmarks it can see."></canvas>
+          <figcaption>
+            <span id="status" class="status">&nbsp;</span>
+            <span class="hint">The robot uses the simplest strategy from the paper: it points its camera where it can see
+            the most map landmarks. Hover over the map to steer the camera yourself, or tap on a phone.</span>
+          </figcaption>
+        </figure>
+        <div class="paper-body">
+          <p class="venue">ICRA 2024</p>
+          <h3><a href="https://arxiv.org/abs/2310.02650">Active Visual Localization for Multi-Agent Collaboration: A Data-Driven Approach</a></h3>
+          <p class="authors"><strong>Matthew Hanlon</strong>*, Boyang Sun*, Marc Pollefeys, Hermann Blum <span class="note">* equal contribution</span></p>
+          <p>
+            A robot often has to localise itself in a map that another device has already built.
+            Here the map was recorded with a HoloLens 2 headset at head height, while the robot
+            sees the room from close to the floor, where furniture blocks much of the view. The
+            robot can choose where to point its camera, so we asked how it should pick the view
+            that will localise best. We trained a small model on simulated indoor scenes to predict
+            whether a view will localise accurately, and the robot takes the best of many candidate
+            views. We compared it with existing strategies in simulation and on a Spot robot with a
+            camera on its arm. On the robot it localised within 0.5&nbsp;m at 10 of 12 test positions,
+            compared with 6 when simply looking ahead. This was my master's thesis at ETH Zürich.
+          </p>
+          <p class="paper-links">
+            <a href="https://arxiv.org/abs/2310.02650">arXiv</a>
+            <a href="https://arxiv.org/pdf/2310.02650">PDF</a>
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <ul class="timeline">
+        <li><span class="when">2021 – 2023</span><span><b>MSc Robotics, Systems and Control</b>, ETH Zürich</span></li>
+        <li><span class="when">2017 – 2020</span><span><b>BSc Mechanical Engineering</b>, ETH Zürich</span></li>
+      </ul>
+    </section>
+
+    <footer>Matthew Hanlon · Zürich · 2026</footer>
+  </main>
+  <script src="map.js"></script>
+</body>
+</html>
